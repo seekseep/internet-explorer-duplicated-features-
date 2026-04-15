@@ -20,3 +20,4 @@ Internet Explorer 11 (IE の最終版) で利用できたが、現行の Microso
 - [AGENTS.md](AGENTS.md) — ドキュメント規約とテンプレート
 - [javascript/](javascript/) — 廃止された JS 機能ごとのドキュメントとサンプル
   - [javascript/README.md](javascript/README.md) — 一覧
+# internet-explorer-duplicated-features-
