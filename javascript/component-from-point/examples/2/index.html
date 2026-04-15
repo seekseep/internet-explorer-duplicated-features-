@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>elementFromPoint + hit test (modern)</title>
+    <style>
+      #box {
+        width: 200px;
+        height: 150px;
+        overflow: auto;
+        border: 1px solid #333;
+        padding: 4px;
+      }
+      #inner {
+        width: 400px;
+        height: 400px;
+        background: linear-gradient(45deg, #eef, #fee);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>elementFromPoint sample (modern standard)</h1>
+    <p>スクロールバー付きの領域でマウスを動かすと、当たり領域を標準 API で判定して表示する。</p>
+    <div id="box">
+      <div id="inner"></div>
+    </div>
+    <p id="log">move the mouse over the box</p>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>applets / plugins is gone (Edge)</title>
+  </head>
+  <body>
+    <h1>applets / plugins sample (modern standard)</h1>
+    <p>
+      Java アプレットと NPAPI プラグインは現行 Edge では動作しない。<code>document.applets</code>
+      は常に空で、<code>document.plugins</code> は単なる <code>&lt;embed&gt;</code>
+      コレクションに再定義されている。
+    </p>
+
+    <!-- applet は obsolete。パース自体はされるが、Java は動作しない。 -->
+    <applet id="clock" code="Clock.class" width="150" height="50">
+      Java plugin is not available.
+    </applet>
+
+    <!-- <embed> は残っているが、type="application/x-shockwave-flash" をブラウザは処理しない。 -->
+    <embed id="movie" src="sample.swf" type="application/x-shockwave-flash" width="200" height="100" />
+
+    <button id="btn">Inspect applets / plugins</button>
+    <pre id="log"></pre>
+    <script src="main.js"></script>
+  </body>
+</html>

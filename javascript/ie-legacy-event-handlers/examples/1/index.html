@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>IE legacy event handlers (IE11)</title>
+  </head>
+  <body>
+    <h1>onpropertychange / onresizestart / onresizeend (IE11 only)</h1>
+
+    <h2>onpropertychange</h2>
+    <p>下のボタンで input の value 属性を JS から書き換えると onpropertychange が発火する。</p>
+    <input id="input" type="text" value="initial" />
+    <button id="set">set value to "updated"</button>
+    <p id="log"></p>
+
+    <h2>onresizestart / onresizeend</h2>
+    <p>contentEditable な box のハンドルをドラッグしてリサイズすると開始/終了で発火する。</p>
+    <div
+      id="box"
+      contenteditable="true"
+      style="width: 160px; height: 80px; border: 1px solid #888; padding: 8px;"
+    >
+      resize me
+    </div>
+    <p id="size-log"></p>
+
+    <script src="main.js"></script>
+  </body>
+</html>

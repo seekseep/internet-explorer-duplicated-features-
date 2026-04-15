@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>window.external replacement (Edge)</title>
+    <!--
+      OpenSearch 記述ファイルを宣言的に公開する。対応ブラウザはこの link 要素を
+      検出し、ユーザーに「検索エンジンとして追加」する UI を提供する。
+      スクリプトから能動的に追加を要求する API は現行標準には存在しない。
+    -->
+    <link
+      rel="search"
+      type="application/opensearchdescription+xml"
+      title="Example Search"
+      href="opensearch.xml"
+    />
+  </head>
+  <body>
+    <h1>window.external replacement sample (modern standard)</h1>
+    <p>
+      お気に入り追加と検索プロバイダー登録は、Web コンテンツから強制的に行える標準 API がありません。ユーザー操作に委ねる形に置き換えます。
+    </p>
+    <h2>このページをお気に入りに追加</h2>
+    <p id="bookmark-hint"></p>
+    <h2>検索プロバイダーを追加</h2>
+    <p>
+      この HTML には
+      <code>&lt;link rel="search" type="application/opensearchdescription+xml"&gt;</code>
+      が含まれています。Edge の「設定 → プライバシー、検索、サービス → アドレスバーと検索 → 検索エンジンの管理」からこのサイトを選択して追加できます。
+    </p>
+    <p id="log"></p>
+    <script src="main.js"></script>
+  </body>
+</html>

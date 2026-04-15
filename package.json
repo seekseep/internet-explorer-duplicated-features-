@@ -1,0 +1,12 @@
+{
+  "name": "internet-explorer-duplicated-features",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "format": "prettier --write \"**/*.{html,md,js,json}\"",
+    "check": "prettier --check \"**/*.{html,md,js,json}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.3.0"
+  }
+}

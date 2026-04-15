@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>MutationObserver / ResizeObserver (Edge)</title>
+  </head>
+  <body>
+    <h1>MutationObserver / ResizeObserver (modern standard)</h1>
+
+    <h2>MutationObserver (onpropertychange 代替)</h2>
+    <p>下のボタンで input の value 属性を書き換えると MutationObserver が検知する。</p>
+    <input id="input" type="text" value="initial" />
+    <button id="set">set value attribute to "updated"</button>
+    <p id="log"></p>
+
+    <h2>ResizeObserver (onresizestart / onresizeend 代替)</h2>
+    <p>右下のハンドル (CSS resize) でドラッグすると ResizeObserver が寸法変化を通知する。</p>
+    <div
+      id="box"
+      style="
+        width: 160px;
+        height: 80px;
+        border: 1px solid #888;
+        padding: 8px;
+        resize: both;
+        overflow: auto;
+      "
+    >
+      resize me
+    </div>
+    <p id="size-log"></p>
+
+    <script src="main.js"></script>
+  </body>
+</html>

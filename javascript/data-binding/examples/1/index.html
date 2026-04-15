@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>IE Data Binding (IE11)</title>
+  </head>
+  <body>
+    <h1>IE Data Binding sample (IE11 only)</h1>
+    <p>XML Data Island をレコードソースに、table の datasrc/datafld で自動展開する。</p>
+
+    <!-- XML Data Island: DSO として振る舞う。 -->
+    <xml id="books">
+      <records>
+        <record>
+          <title>IE の本</title>
+          <author>山田</author>
+        </record>
+        <record>
+          <title>Edge の本</title>
+          <author>佐藤</author>
+        </record>
+        <record>
+          <title>DOM 標準の本</title>
+          <author>鈴木</author>
+        </record>
+      </records>
+    </xml>
+
+    <table border="1" datasrc="#books">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span datafld="title" dataformatas="text"></span></td>
+          <td><span datafld="author" dataformatas="text"></span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p id="log"></p>
+    <script src="main.js"></script>
+  </body>
+</html>

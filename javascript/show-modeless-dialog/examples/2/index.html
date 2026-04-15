@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>&lt;dialog&gt;.show() (Edge)</title>
+    <style>
+      dialog#palette {
+        position: fixed;
+        top: 80px;
+        right: 40px;
+        margin: 0;
+        padding: 12px;
+        border: 1px solid #333;
+      }
+      dialog#palette button {
+        width: 40px;
+        height: 40px;
+        margin: 4px;
+        border: 1px solid #333;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>&lt;dialog&gt; show (modeless) sample (modern standard)</h1>
+    <p>
+      「カラーパレットを開く」を押すとモードレスなカラーパレットが開き、選択した色が背景に反映されます。開いたままページ本体の操作もできます。
+    </p>
+    <button id="open">カラーパレットを開く</button>
+    <button id="close">パレットを閉じる</button>
+    <p id="log">未選択</p>
+    <dialog id="palette">
+      <p>色を選んでください (選択後も閉じません)</p>
+      <button style="background: #e74c3c" data-color="#e74c3c"></button>
+      <button style="background: #27ae60" data-color="#27ae60"></button>
+      <button style="background: #2980b9" data-color="#2980b9"></button>
+      <button style="background: #f1c40f" data-color="#f1c40f"></button>
+    </dialog>
+    <script src="main.js"></script>
+  </body>
+</html>

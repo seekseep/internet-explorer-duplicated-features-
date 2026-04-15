@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Manual data rendering (modern)</title>
+  </head>
+  <body>
+    <h1>Manual rendering sample (modern standard)</h1>
+    <p>同じ書籍リストを JS 配列 + &lt;template&gt; で描画する。</p>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <template id="row">
+      <tr>
+        <td class="title"></td>
+        <td class="author"></td>
+      </tr>
+    </template>
+
+    <p id="log"></p>
+    <script src="main.js"></script>
+  </body>
+</html>

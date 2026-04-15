@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Custom multi-select (Edge)</title>
+    <style>
+      .thumb {
+        width: 80px;
+        height: 80px;
+        margin: 4px;
+        background: #cde;
+        display: inline-block;
+        text-align: center;
+        line-height: 80px;
+        font-family: sans-serif;
+        cursor: pointer;
+      }
+      .thumb.is-selected {
+        outline: 2px solid #0366d6;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Custom multi-select sample (modern standard)</h1>
+    <p>Click to toggle. Ctrl/Cmd+Click keeps previous selection.</p>
+    <div id="gallery">
+      <img id="img1" class="thumb" alt="1" />
+      <img id="img2" class="thumb" alt="2" />
+      <img id="img3" class="thumb" alt="3" />
+      <img id="img4" class="thumb" alt="4" />
+    </div>
+    <button id="btn">Select img1, img3, img4 programmatically</button>
+    <p id="log"></p>
+    <script src="main.js"></script>
+  </body>
+</html>

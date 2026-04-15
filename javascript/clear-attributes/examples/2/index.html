@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>clear attributes via removeAttribute (Edge)</title>
+    <style>
+      .primary {
+        color: #c33;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>clear attributes sample (modern standard)</h1>
+    <p id="target" class="primary" title="sample paragraph" data-role="cta" lang="ja">
+      この要素の属性を標準 API で一括削除します。
+    </p>
+    <button id="clear">属性を全削除 (id は保持)</button>
+    <pre id="log"></pre>
+    <script src="main.js"></script>
+  </body>
+</html>

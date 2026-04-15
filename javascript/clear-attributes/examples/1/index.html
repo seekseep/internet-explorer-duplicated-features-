@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>clearAttributes (IE11)</title>
+    <style>
+      .primary {
+        color: #c33;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>clearAttributes sample (IE11 only)</h1>
+    <p
+      id="target"
+      class="primary"
+      title="sample paragraph"
+      data-role="cta"
+      lang="ja"
+    >
+      この要素の属性を clearAttributes で一括削除します。
+    </p>
+    <button id="clear">clearAttributes() を呼ぶ</button>
+    <pre id="log"></pre>
+    <script src="main.js"></script>
+  </body>
+</html>

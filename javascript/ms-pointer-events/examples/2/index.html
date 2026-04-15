@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pointer events (modern)</title>
+    <style>
+      html {
+        touch-action: none;
+      }
+      #pad {
+        width: 400px;
+        height: 240px;
+        border: 1px solid #333;
+        background: #fafafa;
+        touch-action: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pointer events sample (modern standard)</h1>
+    <p>パッド内をドラッグするとポインタの軌跡が描画されます。</p>
+    <canvas id="pad" width="400" height="240"></canvas>
+    <p id="log"></p>
+    <script src="main.js"></script>
+  </body>
+</html>

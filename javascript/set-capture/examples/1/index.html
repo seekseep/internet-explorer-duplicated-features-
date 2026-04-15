@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>setCapture (IE11)</title>
+    <style>
+      #track {
+        position: relative;
+        width: 400px;
+        height: 24px;
+        background: #eee;
+        border: 1px solid #999;
+        margin: 16px 0;
+      }
+      #thumb {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 24px;
+        height: 24px;
+        background: #36c;
+        cursor: grab;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>setCapture sample (IE11 only)</h1>
+    <p>つまみをドラッグしてスライダーを操作します。トラックの外にマウスを出しても追従します。</p>
+    <div id="track"><div id="thumb"></div></div>
+    <p id="log">value: 0</p>
+    <script src="main.js"></script>
+  </body>
+</html>

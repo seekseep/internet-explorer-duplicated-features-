@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>入力ダイアログ</title>
+  </head>
+  <body>
+    <p id="msg"></p>
+    <input id="name" type="text" />
+    <button id="ok">OK</button>
+    <button id="cancel">キャンセル</button>
+    <script>
+      // window.dialogArguments で呼び出し元から渡された値にアクセスできる。
+      document.getElementById('msg').innerText = window.dialogArguments.message
+
+      document.getElementById('ok').onclick = function () {
+        // window.returnValue にセットした値が呼び出し元の戻り値になる。
+        window.returnValue = document.getElementById('name').value
+        window.close()
+      }
+      document.getElementById('cancel').onclick = function () {
+        window.returnValue = ''
+        window.close()
+      }
+    </script>
+  </body>
+</html>

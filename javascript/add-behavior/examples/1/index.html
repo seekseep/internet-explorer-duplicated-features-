@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>#default#userData behavior (IE11)</title>
+    <style>
+      /* IE 組み込みビヘイビアをアタッチする古典的な書き方 */
+      #store {
+        behavior: url(#default#userData);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>userData behavior sample (IE11 only)</h1>
+    <p>メモを入力して Save を押すと、ページを再読込しても内容が復元される。</p>
+    <textarea id="note" rows="4" cols="40"></textarea>
+    <div>
+      <button id="save">Save</button>
+      <button id="clear">Clear</button>
+    </div>
+    <p id="log"></p>
+    <!-- userData ストアの受け皿。behavior は CSS で指定済み。 -->
+    <span id="store" style="display: none"></span>
+    <script src="main.js"></script>
+  </body>
+</html>

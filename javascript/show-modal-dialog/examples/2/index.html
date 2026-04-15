@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>&lt;dialog&gt;.showModal() (Edge)</title>
+    <style>
+      dialog {
+        min-width: 280px;
+        padding: 16px;
+      }
+      dialog form {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      dialog menu {
+        display: flex;
+        gap: 8px;
+        justify-content: flex-end;
+        padding: 0;
+        margin: 8px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>&lt;dialog&gt; showModal sample (modern standard)</h1>
+    <p>「名前を入力」ボタンを押すと同一ドキュメント内のモーダルダイアログが開きます。</p>
+    <button id="open">名前を入力</button>
+    <p id="log"></p>
+    <dialog id="dialog">
+      <form method="dialog">
+        <label>
+          名前
+          <input id="name" type="text" autofocus />
+        </label>
+        <menu>
+          <button value="cancel">キャンセル</button>
+          <button id="ok" value="ok">OK</button>
+        </menu>
+      </form>
+    </dialog>
+    <script src="main.js"></script>
+  </body>
+</html>
